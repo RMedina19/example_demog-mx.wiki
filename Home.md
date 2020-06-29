@@ -9,7 +9,7 @@
 
 **Sobre el respositorio demog-mx**
 - [Descripción de las carpetas](https://github.com/RMedina19/example_demog-mx/wiki/Descripci%C3%B3n-de-las-carpetas-del-repositorio)
-- [Manual de uso del repositorio](https://github.com/RMedina19/example_demog-mx/wiki/Manual-de-uso)
+- [Manual de uso del repositorio](https://github.com/RMedina19/example_demog-mx/wiki/Manual-de-uso-del-repositorio)
 
 **Notas metodológicas**
 - [Fuente de los datos](https://github.com/RMedina19/example_demog-mx/wiki/Fuente-de-los-datos)
