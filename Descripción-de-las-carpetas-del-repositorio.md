@@ -1,4 +1,4 @@
-Los diferentes archivos que conforman el repositorio se han organizado de tal manera que queden clasificados en carpetas. A continuación, se provee una descripción general de las mismas para facilitar la navegación del repositorio
+Los diferentes archivos que conforman el repositorio se han organizado de tal manera que queden clasificados en carpetas. A continuación, se provee una descripción general de las mismas para facilitar la navegación del repositorio.
 
 **1. R:** En esta carpeta se ubica un archivo de código en R en el cual se crean dos funciones necesarias para la limpieza y el modelaje de datos.  
 
