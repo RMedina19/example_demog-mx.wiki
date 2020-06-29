@@ -1,4 +1,4 @@
-**Wiki# **
+**Wiki**
 - [Home](https://github.com/RMedina19/example_demog-mx/wiki)
 
 **PADeCI**
