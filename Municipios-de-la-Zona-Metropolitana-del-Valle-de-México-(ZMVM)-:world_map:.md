@@ -1,4 +1,3 @@
-# Nota metodológica :world_map:
 A continuación se enlistan los municipios que constituyen la Zona Metropolinata del Valle de México (ZMVM), los cuales fueron considerados para la creación de la categoría ZMVM en las bases de datos. 
 - Azcapotzalco
 - Coyoacán
