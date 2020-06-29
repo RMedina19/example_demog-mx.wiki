@@ -7,9 +7,3 @@ Para garantizar la calidad de las proyecciones generadas por el modelo SC-COSMO,
 Los repositorios de PADeCI que son públicos hasta el momento contienen:
 - [Datos demográficos para México](https://github.com/PADeCI/demog-mx)
 - [Datos del Covid-19 en México](https://github.com/PADeCI/covid19-mx-data)
-
-<p align="center">
-<img src = "https://github.com/PADeCI/demog-mx/blob/master/logo.png" alt="logo" width="200"/>
-</p>  
-
-
