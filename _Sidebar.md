@@ -1,5 +1,5 @@
 **Wiki**
-- [Home](https://github.com/RMedina19/example_demog-mx/wiki)
+- [Índice](https://github.com/RMedina19/example_demog-mx/wiki)
 
 **PADeCI**
 - [¿Qué es PADeCI?](https://github.com/RMedina19/example_demog-mx/wiki/Sobre-PADeCI)
