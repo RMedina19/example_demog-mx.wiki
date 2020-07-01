@@ -11,13 +11,13 @@ El repositorio incluye numerosas bases de datos (más detalles en la sección de
 Una vez seleccionada la base que se utilizará, es necesario abrirla en formato raw y copiar el url que aparece en el navegador. 
 
 <p align="center">
-<img src = "https://github.com/PADeCI/demog-mx/blob/master/tutorial_demog1.1.png" alt="logo" width="700"/>
+<img src = "https://github.com/PADeCI/demog-mx/blob/master/tutorial_demog1.png" alt="logo" width="700"/>
 </p> 
 
 
 
 <p align="center">
-<img src = "https://github.com/PADeCI/demog-mx/blob/master/tutorial_demog2.1.png" alt="logo" width="700"/>
+<img src = "https://github.com/PADeCI/demog-mx/blob/master/tutorial_demog1.png" alt="logo" width="700"/>
 </p> 
 
 
