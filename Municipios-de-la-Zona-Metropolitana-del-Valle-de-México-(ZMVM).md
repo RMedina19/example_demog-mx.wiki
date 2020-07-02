@@ -1,4 +1,4 @@
-A continuación se enlistan los municipios que constituyen la Zona Metropolinata del Valle de México (ZMVM), los cuales fueron considerados para la creación de la categoría ZMVM en las bases de datos. 
+A continuación se listan los municipios que constituyen la Zona Metropolitana del Valle de México (ZMVM), los cuales fueron considerados para la creación de la categoría ZMVM en las bases de datos. 
 - Azcapotzalco
 - Coyoacán
 - Cuajimalpa De Morelos
